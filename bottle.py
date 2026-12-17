@@ -3614,7 +3614,8 @@ class DieselServer(ServerAdapter):
     """ Untested. """
 
     def run(self, handler):
-        depr(0, 13, "Diesel is not tested or supported and will be removed.")
+        depr(0, 13, "Diesel is not tested or supported and will be removed.",
+             "Use a different server adapter, such as 'wsgiref' or 'waitress'.")
         from diesel.protocols.wsgi import WSGIApplication
         app = WSGIApplication(handler, port=self.port)
         app.run()
